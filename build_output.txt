@@ -1,0 +1,187 @@
+
+> care-app@0.1.0 build
+> next build
+
+▲ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 8 errors:
+./src/app/document/page.module.css
+Error evaluating Node.js code
+Error: It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+    [at at (C:\Users\blue1\OneDrive\바탕 화면\careTest\node_modules\tailwindcss\dist\lib.js:38:1643)]
+    at turbopack:///[turbopack-node]/transforms/postcss.ts:56:14 [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:165:20]
+    [at <anonymous>]
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35]
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26]
+
+Import traces:
+  Client Component Browser:
+    ./src/app/document/page.module.css [Client Component Browser]
+    ./src/app/document/page.tsx [Client Component Browser]
+    ./src/app/document/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/document/page.module.css [Client Component SSR]
+    ./src/app/document/page.tsx [Client Component SSR]
+    ./src/app/document/page.tsx [Server Component]
+
+
+./src/app/globals.css
+Error evaluating Node.js code
+Error: It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+    [at at (C:\Users\blue1\OneDrive\바탕 화면\careTest\node_modules\tailwindcss\dist\lib.js:38:1643)]
+    at turbopack:///[turbopack-node]/transforms/postcss.ts:56:14 [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:165:20]
+    [at <anonymous>]
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35]
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+./src/app/page.module.css
+Error evaluating Node.js code
+Error: It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+    [at at (C:\Users\blue1\OneDrive\바탕 화면\careTest\node_modules\tailwindcss\dist\lib.js:38:1643)]
+    at turbopack:///[turbopack-node]/transforms/postcss.ts:56:14 [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:165:20]
+    [at <anonymous>]
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35]
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26]
+
+Import trace:
+  Server Component:
+    ./src/app/page.module.css
+    ./src/app/page.tsx
+
+
+./src/components/ui/Button.module.css
+Error evaluating Node.js code
+Error: It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+    [at at (C:\Users\blue1\OneDrive\바탕 화면\careTest\node_modules\tailwindcss\dist\lib.js:38:1643)]
+    at turbopack:///[turbopack-node]/transforms/postcss.ts:56:14 [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:165:20]
+    [at <anonymous>]
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35]
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26]
+
+Import traces:
+  Client Component Browser:
+    ./src/components/ui/Button.module.css [Client Component Browser]
+    ./src/components/ui/Button.tsx [Client Component Browser]
+    ./src/app/document/page.tsx [Client Component Browser]
+    ./src/app/document/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/ui/Button.module.css [Client Component SSR]
+    ./src/components/ui/Button.tsx [Client Component SSR]
+    ./src/app/document/page.tsx [Client Component SSR]
+    ./src/app/document/page.tsx [Server Component]
+
+
+./src/components/ui/Layout.module.css
+Error evaluating Node.js code
+Error: It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+    [at at (C:\Users\blue1\OneDrive\바탕 화면\careTest\node_modules\tailwindcss\dist\lib.js:38:1643)]
+    at turbopack:///[turbopack-node]/transforms/postcss.ts:56:14 [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:165:20]
+    [at <anonymous>]
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35]
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26]
+
+Import trace:
+  Server Component:
+    ./src/components/ui/Layout.module.css
+    ./src/components/ui/Layout.tsx
+    ./src/app/layout.tsx
+
+
+./src/components/ui/ProgressBar.module.css
+Error evaluating Node.js code
+Error: It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+    [at at (C:\Users\blue1\OneDrive\바탕 화면\careTest\node_modules\tailwindcss\dist\lib.js:38:1643)]
+    at turbopack:///[turbopack-node]/transforms/postcss.ts:56:14 [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:165:20]
+    [at <anonymous>]
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35]
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26]
+
+Import traces:
+  Client Component Browser:
+    ./src/components/ui/ProgressBar.module.css [Client Component Browser]
+    ./src/components/ui/ProgressBar.tsx [Client Component Browser]
+    ./src/app/register/page.tsx [Client Component Browser]
+    ./src/app/register/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/ui/ProgressBar.module.css [Client Component SSR]
+    ./src/components/ui/ProgressBar.tsx [Client Component SSR]
+    ./src/app/register/page.tsx [Client Component SSR]
+    ./src/app/register/page.tsx [Server Component]
+
+
+./src/components/ui/Tabs.module.css
+Error evaluating Node.js code
+Error: It looks like you're trying to use `tailwindcss` directly as a PostCSS plugin. The PostCSS plugin has moved to a separate package, so to continue using Tailwind CSS with PostCSS you'll need to install `@tailwindcss/postcss` and update your PostCSS configuration.
+    [at at (C:\Users\blue1\OneDrive\바탕 화면\careTest\node_modules\tailwindcss\dist\lib.js:38:1643)]
+    at turbopack:///[turbopack-node]/transforms/postcss.ts:56:14 [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:165:20]
+    [at <anonymous>]
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35]
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26]
+
+Import traces:
+  Client Component Browser:
+    ./src/components/ui/Tabs.module.css [Client Component Browser]
+    ./src/components/ui/Tabs.tsx [Client Component Browser]
+    ./src/app/document/page.tsx [Client Component Browser]
+    ./src/app/document/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/ui/Tabs.module.css [Client Component SSR]
+    ./src/components/ui/Tabs.tsx [Client Component SSR]
+    ./src/app/document/page.tsx [Client Component SSR]
+    ./src/app/document/page.tsx [Server Component]
+
+
+./src/components/ui/Input.tsx:2:1
+Module not found: Can't resolve './Input.module.css'
+[0m [90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { forwardRef } [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m styles [36mfrom[39m [32m'./Input.module.css'[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { clsx } [36mfrom[39m [32m'clsx'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36minterface[39m [33mInputProps[39m [36mextends[39m [33mReact[39m[33m.[39m[33mInputHTMLAttributes[39m[33m<[39m[33mHTMLInputElement[39m[33m>[39m {[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/components/ui/Input.tsx [Client Component Browser]
+    ./src/app/document/page.tsx [Client Component Browser]
+    ./src/app/document/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/ui/Input.tsx [Client Component SSR]
+    ./src/app/document/page.tsx [Client Component SSR]
+    ./src/app/document/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35])
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26])
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35])
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26])
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35])
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26])
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35])
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26])
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35])
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26])
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35])
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26])
+    at Module.init (turbopack:///[turbopack-node]/transforms/postcss.ts:43:33) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__6d51cb5d._.js:155:35])
+    at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:77:20) [C:\Users\blue1\OneDrive\바탕 화면\careTest\.next\build\chunks\[root-of-the-server]__44695d76._.js:429:26])
+    at <unknown> (./src/components/ui/Input.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
