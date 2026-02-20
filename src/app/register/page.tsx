@@ -27,12 +27,12 @@ export default function RegisterPage() {
         mode: 'onBlur',
         defaultValues: {
             patientName: '',
-            patientGender: undefined,
+            patientGender: '',
             patientDob: '',
             patientPhone: '',
             hospitalName: '',
             hospitalRoom: '',
-            startDate: '',
+            startDate: new Date().toISOString().split('T')[0],
             caregiverName: '',
             caregiverRrn: '',
             caregiverPhone: '',
@@ -91,9 +91,9 @@ export default function RegisterPage() {
     return (
         <div className="flex flex-col min-h-screen bg-white">
             {/* Header */}
-            <header className="sticky top-0 bg-white z-20 pb-4">
+            <header className="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] bg-white z-20 px-6">
                 <div className="relative flex items-center justify-center py-4 border-b border-gray-100">
-                    <Link href="/" className="absolute left-4 p-2 -ml-2 text-gray-800 hover:bg-gray-100 rounded-full transition-colors">
+                    <Link href="/" className="absolute left-0 p-2 text-gray-800 hover:bg-gray-100 rounded-full transition-colors">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M15 19L8 12L15 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                         </svg>
@@ -104,13 +104,13 @@ export default function RegisterPage() {
             </header>
 
             <FormProvider {...methods}>
-                <form onSubmit={handleSubmit(onSubmit)} className="flex-1 flex flex-col p-5 gap-6">
+                <form onSubmit={handleSubmit(onSubmit)} className="flex-1 flex flex-col pt-[110px] py-5 pb-32 gap-6">
                     {step === 1 && <Step1Patient />}
                     {step === 2 && <Step2Caregiver />}
                     {step === 3 && <Step3Agent />}
                     {step === 4 && <Step3Consent />}
 
-                    <div className="mt-auto pt-10 flex gap-3">
+                    <div className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] px-6 py-5 bg-white border-t border-gray-100 flex gap-3 z-30">
                         {step > 1 && (
                             <Button type="button" variant="secondary" onClick={prevStep} className="flex-[0_0_30%]">
                                 이전

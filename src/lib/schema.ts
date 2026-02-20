@@ -6,9 +6,9 @@ const phoneRegex = /^010-?([0-9]{4})-?([0-9]{4})$/;
 export const registerSchema = z.object({
     // Step 1: Patient
     patientName: z.string().min(2, '환자 이름을 입력해주세요.'),
-    patientGender: z.enum(['male', 'female']),
+    patientGender: z.string().min(1, '환자 성별을 선택해주세요'),
     patientDob: z.string().length(6, '생년월일 6자리를 입력해주세요 (예: 800101).').regex(/^\d+$/, '숫자만 입력해주세요.'),
-    patientPhone: z.string().regex(phoneRegex, '유효한 연락처를 입력해주세요 (예: 010-1234-5678).'),
+    patientPhone: z.string().min(1, '연락처를 입력해주세요.').regex(/^\d+$/, '숫자만 입력해주세요.').max(11, '연락처는 최대 11자리까지 입력 가능합니다.'),
     hospitalName: z.string().min(1, '병원명을 입력해주세요.'),
     hospitalRoom: z.string().min(1, '호실을 입력해주세요.'),
     startDate: z.string().refine((date) => {

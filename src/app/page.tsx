@@ -9,14 +9,14 @@ export default function Home() {
       <div className="absolute bottom-[-10%] -left-10 w-[300px] h-[300px] bg-blue-50/30 rounded-full blur-[80px] pointer-events-none" />
 
       {/* Hero Section */}
-      <header className="relative pt-24 pb-12 px-7">
+      <header className="relative pt-12 pb-12 pl-2">
         <div className="relative animate-in fade-in slide-in-from-bottom-4 duration-1000">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-blue-600 text-[11px] font-bold mb-6 tracking-widest uppercase">
             <span className="w-1.5 h-1.5 bg-blue-500 rounded-full animate-pulse" />
             Premium Care Service
           </div>
           <h1 className="text-[44px] font-black mb-5 text-gray-900 leading-[1.05] tracking-tight">
-            온누리<span className="text-blue-600">더</span>케어
+            <span className="text-blue-600">온누리</span>케어
           </h1>
           <p className="text-[18px] text-gray-500 font-semibold leading-relaxed max-w-[300px]">
             최고의 정성으로 마음을 다해 <br />
@@ -26,12 +26,12 @@ export default function Home() {
       </header>
 
       {/* Navigation Grid */}
-      <div className="flex flex-col gap-4 px-7 flex-1 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300 fill-mode-both relative z-10">
+      <div className="flex flex-col gap-4 flex-1 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300 fill-mode-both relative z-10">
         <Link
           href="/register"
-          className="group relative bg-[#F2F4F6] rounded-[32px] p-8 flex flex-col gap-5 transition-all active:scale-[0.97] hover:bg-[#EBEEF1] hover:shadow-[0_4px_20px_rgba(0,0,0,0.02)]"
+          className="group relative bg-[#F2F4F6] rounded-[28px] p-6 flex flex-col gap-5 transition-all active:scale-[0.97] hover:bg-[#EBEEF1] hover:shadow-[0_4px_20px_rgba(0,0,0,0.02)]"
         >
-          <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl shadow-sm group-hover:scale-110 transition-transform duration-500">
+          <div className="w-8 h-8 rounded-2xl flex items-center justify-center text-3xl shadow-sm group-hover:scale-110 transition-transform duration-500">
             📝
           </div>
           <div>
@@ -50,9 +50,9 @@ export default function Home() {
 
         <Link
           href="/document"
-          className="group relative bg-[#F2F4F6] rounded-[32px] p-8 flex flex-col gap-5 transition-all active:scale-[0.97] hover:bg-[#EBEEF1] hover:shadow-[0_4px_20px_rgba(0,0,0,0.02)]"
+          className="group relative bg-[#F2F4F6] rounded-[28px] p-6 flex flex-col gap-5 transition-all active:scale-[0.97] hover:bg-[#EBEEF1] hover:shadow-[0_4px_20px_rgba(0,0,0,0.02)]"
         >
-          <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl shadow-sm group-hover:scale-110 transition-transform duration-500">
+          <div className="w-8 h-8 rounded-2xl flex items-center justify-center text-3xl shadow-sm group-hover:scale-110 transition-transform duration-500">
             📄
           </div>
           <div>
@@ -71,7 +71,7 @@ export default function Home() {
       </div>
 
       {/* Support Section */}
-      <div className="px-7 mt-12 mb-4 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-500 fill-mode-both relative z-10">
+      <div className="mt-12 mb-4 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-500 fill-mode-both relative z-10">
         <div className="bg-blue-50/40 rounded-[24px] p-6 border border-blue-50/50">
           <p className="text-[15px] text-blue-700 font-bold mb-1">
             도움이 필요하신가요?
@@ -83,7 +83,7 @@ export default function Home() {
         </div>
       </div>
 
-      <footer className="px-7 py-12 text-center relative z-10">
+      <footer className="py-12 text-center relative z-10">
         <p className="text-gray-300 text-[13px] font-bold tracking-tight italic">
           &copy; 2026 ONNURI THE CARE. All Rights Reserved.
         </p>

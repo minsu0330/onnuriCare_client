@@ -15,6 +15,7 @@ export default function Step1Patient() {
                 <Input
                     label="이름"
                     placeholder="김환자"
+                    filterType="noNumbers"
                     {...register('patientName')}
                     error={errors.patientName?.message}
                 />
@@ -62,14 +63,17 @@ export default function Step1Patient() {
                 placeholder="800101"
                 maxLength={6}
                 inputMode="numeric"
+                filterType="onlyNumbers"
                 {...register('patientDob')}
                 error={errors.patientDob?.message}
             />
 
             <Input
                 label="연락처"
-                placeholder="010-1234-5678"
+                placeholder="'-' 없이 숫자만 입력"
                 type="tel"
+                maxLength={11}
+                filterType="onlyNumbers"
                 {...register('patientPhone')}
                 error={errors.patientPhone?.message}
             />

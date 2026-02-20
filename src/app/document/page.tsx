@@ -69,9 +69,9 @@ export default function DocumentPage() {
     return (
         <div className="flex flex-col min-h-screen bg-white">
             {/* Header with Back Button */}
-            <header className="sticky top-0 bg-white z-20">
+            <header className="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] bg-white z-20 px-6">
                 <div className="relative flex items-center justify-center py-4 border-b border-gray-100">
-                    <Link href="/" className="absolute left-4 p-2 -ml-2 text-gray-800 hover:bg-gray-100 rounded-full transition-colors">
+                    <Link href="/" className="absolute left-0 p-2 text-gray-800 hover:bg-gray-100 rounded-full transition-colors">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M15 19L8 12L15 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                         </svg>
@@ -80,7 +80,7 @@ export default function DocumentPage() {
                 </div>
             </header>
 
-            <div className="flex flex-col p-5 gap-6 flex-1">
+            <div className="flex flex-col pt-[60px] py-5 pb-32 gap-6 flex-1">
                 <Tabs
                     items={[
                         { id: 'caregiver', label: '간병인 기준' },
@@ -123,7 +123,7 @@ export default function DocumentPage() {
                                 />
                                 <Input
                                     label="연락처"
-                                    placeholder="010-0000-0000"
+                                    placeholder="'-' 없이 숫자만 입력"
                                     type="tel"
                                     value={phone}
                                     onChange={(e) => setPhone(e.target.value)}
@@ -169,7 +169,7 @@ export default function DocumentPage() {
                             )}
                         </div>
 
-                        <div className="flex gap-3 mt-auto">
+                        <div className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] px-6 py-5 bg-white border-t border-gray-100 flex gap-3 z-30">
                             <Button variant="secondary" onClick={() => setSearchResult(null)} className="flex-[0_0_30%]">
                                 재조회
                             </Button>

@@ -87,9 +87,9 @@ export default function RrnInput({
                     ref={frontRef}
                     value={front}
                     onChange={handleFrontChange}
-                    placeholder="800101"
+                    placeholder="000000"
                     className={clsx(
-                        "w-full p-4 rounded-xl border border-gray-300 bg-gray-50 text-base text-gray-900 transition-all outline-none text-center tracking-widest",
+                        "w-full p-4 rounded-xl border border-gray-300 bg-gray-50 text-base text-gray-900 transition-all outline-none tracking-widest",
                         "focus:border-blue-500 focus:bg-white focus:ring-1 focus:ring-blue-500",
                         error && "border-red-500 bg-red-50 focus:ring-red-500"
                     )}
@@ -102,9 +102,9 @@ export default function RrnInput({
                         ref={backRef}
                         value={back}
                         onChange={handleBackChange}
-                        placeholder={variant === 'full' ? "1******" : "1"}
+                        placeholder={variant === 'full' ? "******" : "1"}
                         className={clsx(
-                            "w-full p-4 rounded-xl border border-gray-300 bg-gray-50 text-base text-gray-900 transition-all outline-none text-center tracking-widest",
+                            "w-full p-4 rounded-xl border border-gray-300 bg-gray-50 text-base text-gray-900 transition-all outline-none tracking-widest",
                             "focus:border-blue-500 focus:bg-white focus:ring-1 focus:ring-blue-500",
                             error && "border-red-500 bg-red-50 focus:ring-red-500"
                         )}
