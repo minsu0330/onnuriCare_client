@@ -20,9 +20,7 @@ export const registerSchema = z.object({
     caregiverGender: z.string().min(1, '간병인 성별을 선택해주세요'),
     caregiverDob: z.string().length(6, '생년월일 6자리를 입력해주세요 (예: 800101).').regex(/^\d+$/, '숫자만 입력해주세요.'),
     caregiverPhone: z.string().regex(phoneRegex, '유효한 연락처를 입력해주세요.'),
-    caregiverRelation: z.enum(['family', 'acquaintance', 'thirdParty'], {
-        errorMap: () => ({ message: '환자와의 관계를 선택해주세요.' }),
-    }),
+    caregiverRelation: z.string().min(1, '환자와의 관계를 선택해주세요.'),
 
     bank: z.string().min(1, '은행을 선택해주세요.'),
     accountNumber: z.string().min(1, '계좌번호를 입력해주세요.').regex(/^\d+$/, '숫자만 입력해주세요.'),
