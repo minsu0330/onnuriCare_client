@@ -34,8 +34,12 @@ export default function RegisterPage() {
             hospitalRoom: '',
             startDate: new Date().toISOString().split('T')[0],
             caregiverName: '',
-            caregiverRrn: '',
+            caregiverGender: '',
+            caregiverDob: '',
             caregiverPhone: '',
+            caregiverRelation: '',
+            bank: '',
+            accountNumber: '',
             agentName: '',
             agentPhone: '',
             insuranceCompany: '',
@@ -51,7 +55,7 @@ export default function RegisterPage() {
         if (step === 1) {
             fieldsToValidate = ['patientName', 'patientGender', 'patientDob', 'patientPhone', 'hospitalName', 'hospitalRoom'];
         } else if (step === 2) {
-            fieldsToValidate = ['startDate', 'caregiverName', 'caregiverRrn', 'caregiverPhone'];
+            fieldsToValidate = ['startDate', 'caregiverName', 'caregiverGender', 'caregiverDob', 'caregiverPhone', 'caregiverRelation', 'bank', 'accountNumber'];
         } else if (step === 3) {
             fieldsToValidate = ['agentName', 'agentPhone', 'insuranceCompany'];
         }

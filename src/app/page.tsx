@@ -18,9 +18,8 @@ export default function Home() {
           <h1 className="text-[44px] font-black mb-5 text-gray-900 leading-[1.05] tracking-tight">
             <span className="text-blue-600">온누리</span>케어
           </h1>
-          <p className="text-[18px] text-gray-500 font-semibold leading-relaxed max-w-[300px]">
-            최고의 정성으로 마음을 다해 <br />
-            가족처럼 케어해 드립니다.
+          <p className="text-[16px] text-gray-500 font-semibold leading-relaxed max-w-[300px]">
+            가족 간병부터 일반 간병까지<br />복잡한 간병비 보험 청구를 간편하게
           </p>
         </div>
       </header>

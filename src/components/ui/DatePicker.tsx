@@ -1,32 +1,35 @@
 import React, { forwardRef } from 'react';
+import { clsx } from 'clsx';
 import Input from './Input';
 
 interface DatePickerProps extends React.InputHTMLAttributes<HTMLInputElement> {
     label?: string;
+    subLabel?: string;
     error?: string;
 }
 
-const DatePicker = forwardRef<HTMLInputElement, DatePickerProps>(({ label, error, ...props }, ref) => {
+const DatePicker = forwardRef<HTMLInputElement, DatePickerProps>(({ label, subLabel, error, ...props }, ref) => {
     return (
-        <div className="datepicker-container relative w-full">
+        <div className="datepicker-container w-full">
             <Input
                 {...props}
                 ref={ref}
                 label={label}
+                subLabel={subLabel}
                 error={error}
                 type="date"
                 /* 웹에서 깨지지 않도록 불필요한 패딩은 모두 제거하고, 
                    오직 브라우저 기본 UI만 투명하게 죽입니다.
                 */
                 className="w-full text-left appearance-none"
-            />
-
-            {/* 커스텀 화살표 - 레이아웃에 영향을 주지 않는 절대 위치 */}
-            <div className="absolute right-4 top-[3rem] pointer-events-none text-gray-400">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M6 9L12 15L18 9" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-            </div>
+            >
+                {/* 커스텀 화살표 - 이제 Input 내부의 relative 컨테이너를 기준으로 정렬됨 */}
+                <div className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-gray-400 transition-all">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 9L12 15L18 9" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                </div>
+            </Input>
 
             <style jsx global>{`
                 input[type="date"] {

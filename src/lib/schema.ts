@@ -17,8 +17,15 @@ export const registerSchema = z.object({
 
     // Step 2: Caregiver & Agent
     caregiverName: z.string().min(2, '간병인 이름을 입력해주세요.'),
-    caregiverRrn: z.string().regex(/^\d{6}-[1-4]\d{6}$/, '올바른 주민등록번호 형식이 아닙니다 (예: 800101-1234567).'),
+    caregiverGender: z.string().min(1, '간병인 성별을 선택해주세요'),
+    caregiverDob: z.string().length(6, '생년월일 6자리를 입력해주세요 (예: 800101).').regex(/^\d+$/, '숫자만 입력해주세요.'),
     caregiverPhone: z.string().regex(phoneRegex, '유효한 연락처를 입력해주세요.'),
+    caregiverRelation: z.enum(['family', 'acquaintance', 'thirdParty'], {
+        errorMap: () => ({ message: '환자와의 관계를 선택해주세요.' }),
+    }),
+
+    bank: z.string().min(1, '은행을 선택해주세요.'),
+    accountNumber: z.string().min(1, '계좌번호를 입력해주세요.').regex(/^\d+$/, '숫자만 입력해주세요.'),
 
     agentName: z.string().min(2, '담당 설계사 이름을 입력해주세요.'),
     agentPhone: z.string().regex(phoneRegex, '유효한 연락처를 입력해주세요.'),
@@ -37,3 +44,10 @@ export const insuranceCompanies = [
     '삼성화재', '현대해상', 'KB손해보험', 'DB손해보험', 'NH농협손해보험',
     '교보생명', '한화생명', '삼성생명'
 ];
+
+// Bank list for caregiver payment information
+export const banks = [
+    '신한은행', '국민은행', '우리은행', '하나은행', '기업은행',
+    '농협은행', 'SC제일은행', '경남은행', '대구은행', '부산은행'
+];
+

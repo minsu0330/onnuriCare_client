@@ -10,14 +10,14 @@ export default function Step3Consent() {
         <div className="flex flex-col gap-6 animate-fadeIn">
             <h2 className="text-xl font-bold text-gray-900 mb-2">개인정보 수집 및 이용 동의</h2>
 
-            <div className="bg-gray-50 p-5 rounded-2xl max-h-[300px] overflow-y-auto text-sm leading-relaxed text-gray-700 border border-gray-200">
+            <div className="bg-gray-50 p-5 rounded-2xl max-h-[320px] overflow-y-auto text-sm leading-relaxed text-gray-700 border border-gray-200">
                 <p><strong>[개인정보 수집 및 이용 동의서]</strong></p>
                 <br />
                 <p>본 서비스는 간병인 매칭 및 입퇴원 서류 등록을 위하여 아래와 같이 개인정보를 수집 및 이용합니다.</p>
                 <br />
                 <p><strong>1. 수집하는 개인정보 항목</strong></p>
-                <p>- 환자: 성명, 생년월일, 연락처, 입원 병원 정보, 간병 신청일</p>
-                <p>- 간병인: 성명, 주민등록번호, 연락처</p>
+                <p>- 환자: 성명, 성별, 생년월일, 연락처, 입원 병원 정보, 간병 신청일</p>
+                <p>- 간병인: 성명, 성별, 생년월일, 연락처, 계좌 정보</p>
                 <p>- 담당 설계사: 성명, 연락처, 보험사</p>
                 <br />
                 <p><strong>2. 개인정보의 수집 및 이용 목적</strong></p>
@@ -39,9 +39,6 @@ export default function Step3Consent() {
                     {...register('consentAgreed')}
                 />
                 <span className="text-base font-medium text-gray-900">[필수] 위 내용을 확인하였으며 내용에 동의합니다.</span>
-                {errors.consentAgreed && (
-                    <span className="text-red-500 text-sm ml-auto">필수</span>
-                )}
             </label>
         </div>
     );
